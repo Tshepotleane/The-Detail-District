@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact The Detail District in Soweto for vehicle washing, detailing and booking enquiries.">
+
+    <title>Contact Us | The Detail District</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/main.js" defer></script>
+    <script src="js/validation.js" defer></script>
+    <script src="js/api.js" defer></script>
+</head>
+
+<body>
+
+      <!-- Accessibility: Skip navigation -->
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="index.html" class="logo">
+            THE DETAIL<span> DISTRICT.</span>
+        </a>
+
+        <button class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links">☰</button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" class="active"
+                aria-current="page">Contact</a></li>
+        </ul>
+
+        <button class="theme-toggle" type="button"
+            aria-label="Switch to light mode">◐</button>
+
+    </nav>
+</header>
+
+<main id="main-content">
+
+    <section class="page-hero">
+        <div class="container">
+            <p class="eyebrow">LET'S CONNECT</p>
+            <h1>Get in <span>Touch.</span></h1>
+            <p>
+                Have a question or need a quotation?
+                We'd love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+
+        <div class="container contact-grid">
+
+            <!-- CONTACT INFORMATION -->
+
+            <div class="contact-info">
+
+                <p class="eyebrow">CONTACT INFORMATION</p>
+
+                <h2>
+                    Let's talk about
+                    <span>your vehicle.</span>
+                </h2>
+
+                <div class="contact-detail">
+                    <h3>Location</h3>
+                    <p>Soweto, Gauteng, South Africa</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Business Hours</h3>
+                    <p>Monday – Saturday</p>
+                    <p>08:00 – 17:00</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Email</h3>
+                    <p>hello@thedetaildistrict.example</p>
+                </div>
+
+                <p class="pricing-note">
+                    This is a fictional project business.
+                    Contact details must be replaced with
+                    verified owner information before launch.
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="contact-form-wrapper">
+
+                <form id="contact-form" novalidate>
+
+                    <div class="form-group">
+
+                        <label for="name">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <small class="error-message"
+                            id="name-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="error-message"
+                            id="email-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="service">Service Interested In</label>
+
+                        <select id="service" name="service" required>
+
+                            <option value="">Choose a service</option>
+
+                            <option value="Exterior Wash">
+                                Exterior Wash
+                            </option>
+
+                            <option value="Interior Cleaning">
+                                Interior Cleaning
+                            </option>
+
+                            <option value="Full Valet">
+                                Full Valet
+                            </option>
+
+                            <option value="Premium Detailing">
+                                Premium Detailing
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                        <small class="error-message"
+                            id="service-error"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">Your Message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Tell us how we can help..."
+                            required
+                        ></textarea>
+
+                        <small class="error-message"
+                            id="message-error"></small>
+
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Enquiry
+                    </button>
+
+                    <p id="form-status"
+                        class="form-status"
+                        role="status"
+                        aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LIVE WEATHER API -->
+
+    <section class="weather-section section-padding">
+
+        <div class="container">
+
+            <p class="eyebrow">LOCAL CONDITIONS</p>
+
+            <h2>Weather in <span>Soweto.</span></h2>
+
+            <div class="weather-card" id="weather-card">
+
+                <p id="weather-status" role="status"
+                    aria-live="polite">
+                    Weather information will load shortly.
+                </p>
+
+                <div id="weather-data" hidden>
+
+                    <p class="weather-temperature">
+                        <span id="temperature">--</span>°C
+                    </p>
+
+                    <p id="weather-description"></p>
+
+                    <p>
+                        Wind speed:
+                        <span id="wind-speed">--</span> km/h
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="site-footer">
+
+    <div class="container footer-content">
+
+        <a href="index.html" class="logo">
+            THE DETAIL<span> DISTRICT.</span>
+        </a>
+
+        <p>WHERE EVERY DETAIL MATTERS.</p>
+
+        <p class="copyright">
+            © 2026 The Detail District. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+
+<body>
+
+</html>
