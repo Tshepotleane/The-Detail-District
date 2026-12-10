@@ -165,3 +165,22 @@ Additional project documentation is available in the `docs/` folder:
 ## Future Improvements
 
 Potential future
+## UI/UX Design – Figma Wireframes
+
+The Detail District website was planned using Figma wireframes before implementation.
+
+The wireframes cover four website pages:
+- Home
+- About
+- Services
+- Contact
+
+Both desktop and mobile layouts were designed to guide the website's structure, navigation and responsive behaviour.
+
+### Wireframe Files
+
+The exported Figma wireframes are available in:
+
+`assets/wireframes/`
+
+These designs served as the visual blueprint for the website's HTML, CSS and JavaScript implementation.
