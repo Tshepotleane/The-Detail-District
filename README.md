@@ -5,12 +5,16 @@ A modern, responsive multi-page website concept for **The Detail District**, a p
 
 The website is designed to provide customers with an accessible, user-friendly experience where they can explore detailing services, learn about the business, and submit an enquiry.
 
-> **Project status:** Version 1.0.0 — Development and testing  
+> **Project status:** Version 1.0.0 — Deployed 
 > **Business details:** This is a fictional business concept. Contact details and service prices are placeholders and must be verified before any real-world launch.
 
 ---
 
 ## Project Preview
+
+**Live Website:** https://the-detail-district.netlify.app
+
+**GitHub Repository:** https://github.com/Tshepotleane/The-Detail-District
 
 The Detail District uses a premium automotive-inspired visual identity, combining a charcoal background, neon-lime accents, modern typography, and vehicle detailing imagery.
 
